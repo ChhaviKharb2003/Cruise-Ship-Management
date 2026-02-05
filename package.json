@@ -1,0 +1,41 @@
+{
+  "name": "cruise-ship-management",
+  "version": "1.0.0",
+  "description": "A comprehensive web application for managing cruise ship operations and services",
+  "main": "index.html",
+  "scripts": {
+    "start": "firebase serve",
+    "deploy": "firebase deploy",
+    "deploy:hosting": "firebase deploy --only hosting",
+    "deploy:database": "firebase deploy --only database",
+    "serve": "firebase serve",
+    "test": "echo \"Run test cases from docs/TEST_CASES.md\" && exit 0",
+    "lint": "echo \"Linting not configured\" && exit 0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/cruise-ship-management.git"
+  },
+  "keywords": [
+    "cruise",
+    "management",
+    "firebase",
+    "javascript",
+    "web-app",
+    "booking-system",
+    "order-management"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/yourusername/cruise-ship-management/issues"
+  },
+  "homepage": "https://github.com/yourusername/cruise-ship-management#readme",
+  "devDependencies": {
+    "firebase-tools": "^13.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  }
+}
